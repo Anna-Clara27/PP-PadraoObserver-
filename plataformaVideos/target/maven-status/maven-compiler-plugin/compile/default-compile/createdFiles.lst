@@ -1,0 +1,5 @@
+app\PlataformaVideos.class
+observer\Observer.class
+observer\Cliente.class
+subject\Subject.class
+subject\PlataformaStreaming.class
